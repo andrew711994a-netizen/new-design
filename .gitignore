@@ -1,0 +1,11 @@
+# Ποτέ δεδομένα πελατών στο repo
+*.pdf
+*.xlsx
+*.xls
+*.csv
+*.html
+!.claude/skills/email-pelati/assets/seasonal.html
+!.claude/skills/email-pelati/assets/signature.example.html
+
+# Υπογραφή γραφείου: μόνο τοπικά
+.claude/skills/email-pelati/assets/signature.html
